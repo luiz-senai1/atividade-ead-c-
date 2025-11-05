@@ -1,0 +1,14 @@
+C:\Users\159347624\Documents\senai-05-11\bin\Debug\net8.0\senai-05-11.exe
+C:\Users\159347624\Documents\senai-05-11\bin\Debug\net8.0\senai-05-11.deps.json
+C:\Users\159347624\Documents\senai-05-11\bin\Debug\net8.0\senai-05-11.runtimeconfig.json
+C:\Users\159347624\Documents\senai-05-11\bin\Debug\net8.0\senai-05-11.dll
+C:\Users\159347624\Documents\senai-05-11\bin\Debug\net8.0\senai-05-11.pdb
+C:\Users\159347624\Documents\senai-05-11\obj\Debug\net8.0\senai-05-11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\159347624\Documents\senai-05-11\obj\Debug\net8.0\senai-05-11.AssemblyInfoInputs.cache
+C:\Users\159347624\Documents\senai-05-11\obj\Debug\net8.0\senai-05-11.AssemblyInfo.cs
+C:\Users\159347624\Documents\senai-05-11\obj\Debug\net8.0\senai-05-11.csproj.CoreCompileInputs.cache
+C:\Users\159347624\Documents\senai-05-11\obj\Debug\net8.0\senai-05-11.dll
+C:\Users\159347624\Documents\senai-05-11\obj\Debug\net8.0\refint\senai-05-11.dll
+C:\Users\159347624\Documents\senai-05-11\obj\Debug\net8.0\senai-05-11.pdb
+C:\Users\159347624\Documents\senai-05-11\obj\Debug\net8.0\senai-05-11.genruntimeconfig.cache
+C:\Users\159347624\Documents\senai-05-11\obj\Debug\net8.0\ref\senai-05-11.dll
