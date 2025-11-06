@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("senai-05-11")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+78d2c49586cce4f484a587b1bfc1a57f66269ff4")]
 [assembly: System.Reflection.AssemblyProductAttribute("senai-05-11")]
 [assembly: System.Reflection.AssemblyTitleAttribute("senai-05-11")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
